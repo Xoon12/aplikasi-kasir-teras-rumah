@@ -1,17 +1,17 @@
-# aplikasi_kasir
+# Aplikasi Kasir Teras Rumah
 
-A new Flutter project.
+Aplikasi kasir untuk warung dan restoran, dibuat pakai Flutter dan Firebase.
 
-## Getting Started
+## Fitur
+- Login Owner, Manager, Kasir
+- Tambah pesanan dan hitung total
+- Bayar Cash, Transfer, atau QRIS
+- Laporan penjualan
+- Data tersimpan di cloud
 
-This project is a starting point for a Flutter application.
+## Username dan Password Bawaan
+- Owner: username=owner, password=owner123
+- Manager: username=manager, password=manager123  
+- Kasir: username=kasir1, password=kasir123
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Dibuat pakai Flutter dan Firebase
