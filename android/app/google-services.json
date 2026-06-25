@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "304514368261",
+    "project_id": "teras-rumah-6ede1",
+    "storage_bucket": "teras-rumah-6ede1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:304514368261:android:b6784f6fef6f9ff09d6d6c",
+        "android_client_info": {
+          "package_name": "com.example.aplikasi_kasir"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAo0NWHtUbrKlY8UpwSvhRJRmFvXjY9A4o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

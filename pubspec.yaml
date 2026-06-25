@@ -1,0 +1,32 @@
+name: aplikasi_kasir
+description: "Aplikasi Kasir Teras Rumah"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  fl_chart: ^0.68.0
+  shared_preferences: ^2.2.2
+  path_provider: ^2.1.0
+  csv: ^5.1.1
+  intl: ^0.18.1
+  firebase_core: ^2.24.2
+  cloud_firestore: ^4.14.0
+  flutter_local_notifications: ^17.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/qris_dana.png
+    - assets/logo.png
